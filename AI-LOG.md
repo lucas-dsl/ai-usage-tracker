@@ -17,3 +17,7 @@ O usuário confirmou que tem o Docker Desktop e perguntou quando precisará do G
 O usuário autorizou seguir o checklist por fases. O agente documentou as três operações no DynamoDB, os limites da chave composta para deduplicação e a opção transacional. Preparou o serviço LocalStack, o script de criação da tabela e a verificação de saúde. A execução no Docker depende da confirmação do usuário.
 
 O usuário executou a verificação no Docker Desktop e confirmou a tabela ativa com as duas chaves esperadas. O agente registrou o resultado no checklist local e conferiu o ambiente Windows a pedido do usuário para disponibilizar o Go.
+
+## 2026-12-29 — Codex — Histórico e fluxo de branches
+
+O usuário revisou as regras de trabalho e pediu continuidade com commits sequenciais. O agente comparou o checklist ao histórico, preservou os commits de preparação e infraestrutura na develop e alinhou a main local à referência de entrega. Itens de leitura pessoal ficam abertos até a confirmação do usuário e permitem que o trabalho técnico avance.

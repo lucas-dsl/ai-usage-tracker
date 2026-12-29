@@ -3,10 +3,10 @@
 ## Fluxo de trabalho
 
 - Consulte o enunciado local em `docs/case.html` e a fase em andamento no `TODO.md`. Mantenha o enunciado original, a cópia e o checklist fora do Git.
-- Faça commits pequenos, com um objetivo por commit. Ao terminar cada fase, atualize o `TODO.md` local com o que foi verificado e o que continua pendente.
+- Faça commits pequenos, seguindo o gitflow branch a partir da develop / depois de commitado mergear branch na develop e só la no final quando acabar tudo mergeamos na main, com um objetivo por commit. Ao terminar cada fase, atualize o `TODO.md` local com o que foi verificado e o que continua pendente.
 - Registre cada uso de IA em `AI-LOG.md`, incluindo o pedido, a contribuição e a revisão realizada.
-- O agente não tem acesso ao Docker. Nunca execute comandos Docker, inclusive por meio de scripts, testes ou Makefile.
-- Quando uma etapa exigir Docker, pare e escreva **PAUSA MANUAL**. Entregue os comandos prontos para Git Bash, indique a pasta de execução e o resultado esperado. Aguarde o OK do usuário ou o erro colado antes de continuar.
+- O agente agora tem acesso ao Docker. Confira caso de algum erro peça ajuda manual.
+
 
 ## Stack e requisitos
 
