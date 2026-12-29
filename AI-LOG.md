@@ -21,3 +21,7 @@ O usuário executou a verificação no Docker Desktop e confirmou a tabela ativa
 ## 2026-12-29 — Codex — Histórico e fluxo de branches
 
 O usuário revisou as regras de trabalho e pediu continuidade com commits sequenciais. O agente comparou o checklist ao histórico, preservou os commits de preparação e infraestrutura na develop e alinhou a main local à referência de entrega. Itens de leitura pessoal ficam abertos até a confirmação do usuário e permitem que o trabalho técnico avance.
+
+## 2026-12-29 — Codex — API de gravação
+
+Seguindo a fase 2, o agente implementou o registro de eventos, a validação por campo, a normalização para UTC, a gravação pelo AWS SDK v2 e a consulta de saúde da tabela. Executou `go vet ./...` e `go test ./...` na pasta da API. Os testes verificaram a lista de campos inválidos, custo zero, data futura e conversão de fuso. A demonstração ponta a ponta com os serviços juntos pertence à fase de integração.
